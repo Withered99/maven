@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.withered.witheredlib",
+    "module": "witheredlib",
+    "version": "1.5.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "witheredlib-1.5.0.jar",
+          "url": "witheredlib-1.5.0.jar",
+          "size": 46616,
+          "sha512": "092e46a8863de8654dea155c8aa74f3837a9f376cf56ff8e19ccdd2c912239694e200a9e6ba45f063d2c81af996544c253d727f05fd97b4a815669b9cbe7c4d4",
+          "sha256": "8a9bcc8f71f501d2cc8bfd99200d54b26624ee18fc84cdc93fb8cde1012c31a9",
+          "sha1": "e8753f7ad367be21da90e7986f81787237b88b93",
+          "md5": "d6fefd063bd75c1af195edfb2db3fc2f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.19+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "witheredlib-1.5.0.jar",
+          "url": "witheredlib-1.5.0.jar",
+          "size": 46616,
+          "sha512": "092e46a8863de8654dea155c8aa74f3837a9f376cf56ff8e19ccdd2c912239694e200a9e6ba45f063d2c81af996544c253d727f05fd97b4a815669b9cbe7c4d4",
+          "sha256": "8a9bcc8f71f501d2cc8bfd99200d54b26624ee18fc84cdc93fb8cde1012c31a9",
+          "sha1": "e8753f7ad367be21da90e7986f81787237b88b93",
+          "md5": "d6fefd063bd75c1af195edfb2db3fc2f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "witheredlib-1.5.0-sources.jar",
+          "url": "witheredlib-1.5.0-sources.jar",
+          "size": 27834,
+          "sha512": "b99b8adb01a7c89d5607f93470eb314ad4943f5410c1bcece266e9bf83612db25917d7e72d8a20ca981fec76aacf95f5047a3ecb0137de79cdb70495f102156f",
+          "sha256": "dee6ac65143732835b9f4a73ae42b0aed84e4c9a4e2d5c28eb04cf08cb1277c6",
+          "sha1": "2a36b263bc61019ba3b4d2fd8c067a2d2029fe66",
+          "md5": "c6d6364792882079ff67f1e5df80f879"
+        }
+      ]
+    }
+  ]
+}
